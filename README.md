@@ -26,6 +26,15 @@
   <img src="docs/screenshots/resultado.png" width="48%" alt="Modal de ganador tras girar la ruleta" />
 </div>
 
+### 📱 Más capturas
+
+Pulsa una imagen para verla en grande.
+
+| | |
+|:---:|:---:|
+| <a href="docs/screenshots/tema-sunset-candy.png"><img src="docs/screenshots/tema-sunset-candy.png" alt="Ruleta con seis comidas en el tema rosado Sunset Candy" width="420" /></a><br /><sub>Lista de seis opciones con el tema Sunset Candy</sub> | <a href="docs/screenshots/configuracion.png"><img src="docs/screenshots/configuracion.png" alt="Ventana Configuración con tema, duración de giro, modo sorteo y sonidos" width="420" /></a><br /><sub>Configuración: tema, duración de giro, Modo Sorteo y sonido</sub> |
+| <a href="docs/screenshots/historial-sorteo.png"><img src="docs/screenshots/historial-sorteo.png" alt="Historial con cuatro ganadores numerados en el tema Dark Minimalist" width="420" /></a><br /><sub>Historial tras cuatro giros en Modo Sorteo: de seis opciones quedan dos</sub> | <a href="docs/screenshots/manual-de-uso.png"><img src="docs/screenshots/manual-de-uso.png" alt="Ventana Manual de Uso con instrucciones de la ruleta" width="420" /></a><br /><sub>Manual de uso integrado</sub> |
+
 ## ✨ Características
 
 | Característica | Detalle |
@@ -105,6 +114,8 @@ No hay backend ni datos sensibles. La lista compartida viaja en la URL y se deco
 
 ## 🚧 Lo que todavía no existe
 
+- **No está adaptada a móvil:** a 390 px de ancho el contenido se desborda en horizontal y se cortan botones de la cabecera y de la lista.
+- En el tema Sunset Candy el texto del botón «Compartir Ruleta» apenas contrasta con el fondo.
 - Al compartir, una lista muy larga puede producir una URL demasiado larga; no hay acortador.
 - El "azar" usa `Math.random`, no una fuente criptográfica: no sirve para sorteos con validez legal.
 - Sin ganador ponderado (todas las opciones pesan igual).
